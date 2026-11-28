@@ -1,0 +1,7 @@
+.DS_Store
+__MACOSX/
+*.log
+*.vvp
+*.vcd
+build/
+sim/
